@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# CamGrid local data - never commit these
+camgrid_cache/
+camgrid_keys.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
